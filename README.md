@@ -1,4 +1,4 @@
-# Powerfull Gym React Project
+# Sport Center React Project
 
 A modern sports center website interface built with React, CSS, and JavaScript.
 
@@ -10,7 +10,9 @@ A modern sports center website interface built with React, CSS, and JavaScript.
 
 ## Live Demo
 [GITHUB PAGE LINK](https://neslihan1999ulug.github.io/React-Sport-Center-Project/)
-[Project Preview](./public/images/project-pre.gif)
+
+## Project Preview
+![Project Preview](./public/images/project-pre.gif)
 
 ## Features
 
